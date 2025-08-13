@@ -1,0 +1,108 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2025-08-12T12:00:00.000Z",
+  "__export_source": "insomnia.desktop.app:v2025.1.0",
+  "resources": [
+    {
+      "_id": "wrk_livros_api",
+      "parentId": null,
+      "modified": 0,
+      "created": 0,
+      "name": "Livros API",
+      "_type": "workspace"
+    },
+    {
+      "_id": "req_get_all",
+      "parentId": "wrk_livros_api",
+      "modified": 0,
+      "created": 0,
+      "url": "http://localhost/API/livros_api/index.php",
+      "name": "Listar todos os livros",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "_type": "request"
+    },
+    {
+      "_id": "req_get_id",
+      "parentId": "wrk_livros_api",
+      "modified": 0,
+      "created": 0,
+      "url": "http://localhost/API/livros_api/index.php?id=1",
+      "name": "Buscar livro por ID",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "_type": "request"
+    },
+    {
+      "_id": "req_search",
+      "parentId": "wrk_livros_api",
+      "modified": 0,
+      "created": 0,
+      "url": "http://localhost/API/livros_api/index.php?search=tolkien",
+      "name": "Buscar livro por título/autor",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "_type": "request"
+    },
+    {
+      "_id": "req_post",
+      "parentId": "wrk_livros_api",
+      "modified": 0,
+      "created": 0,
+      "url": "http://localhost/API/livros_api/index.php",
+      "name": "Adicionar livro (POST)",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"O Senhor dos Anéis\",\n  \"autor\": \"J.R.R. Tolkien\",\n  \"ano\": 1954,\n  \"quantidade\": 5\n}"
+      },
+      "parameters": [],
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" },
+        { "name": "Authorization", "value": "meu-token-secreto" }
+      ],
+      "_type": "request"
+    },
+    {
+      "_id": "req_put",
+      "parentId": "wrk_livros_api",
+      "modified": 0,
+      "created": 0,
+      "url": "http://localhost/API/livros_api/index.php?id=1",
+      "name": "Atualizar livro (PUT)",
+      "method": "PUT",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"O Hobbit\",\n  \"autor\": \"J.R.R. Tolkien\",\n  \"ano\": 1937,\n  \"quantidade\": 3\n}"
+      },
+      "parameters": [],
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" },
+        { "name": "Authorization", "value": "meu-token-secreto" }
+      ],
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete",
+      "parentId": "wrk_livros_api",
+      "modified": 0,
+      "created": 0,
+      "url": "http://localhost/API/livros_api/index.php?id=1",
+      "name": "Excluir livro (DELETE)",
+      "method": "DELETE",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        { "name": "Authorization", "value": "meu-token-secreto" }
+      ],
+      "_type": "request"
+    }
+  ]
+}
